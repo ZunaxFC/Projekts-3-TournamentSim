@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://betkohabilvg7"]
+
+[ext_resource type="Script" uid="uid://bot0r6d4fnw8p" path="res://Scripts/TournamentManager.cs" id="1_jsoeo"]
+[ext_resource type="Script" uid="uid://6osfmsrwux2b" path="res://Scripts/Obstacle.cs" id="2_4e2r1"]
+
+[node name="Tournament" type="Node2D" unique_id=1569340373]
+script = ExtResource("1_jsoeo")
+
+[node name="PrinterQueue" type="Node" parent="." unique_id=1476772793]
+script = ExtResource("2_4e2r1")
+
+[node name="WifiDrop" type="Node" parent="." unique_id=537770034]
+script = ExtResource("2_4e2r1")
+ObstacleName = "Pazūd internets"
+Penalty = 12
+
+[node name="MissingMarker" type="Node" parent="." unique_id=76409540]
+script = ExtResource("2_4e2r1")
+ObstacleName = "Pazudis marķieris"
+Penalty = 8
